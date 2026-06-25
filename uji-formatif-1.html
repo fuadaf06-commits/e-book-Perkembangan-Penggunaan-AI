@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 1 | Pengantar Era AI & Generasi Z</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 50%, rgba(72, 0, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 210, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(138, 43, 226, 0.06) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Top bar */
+        .top-bar {
+            padding: 1rem 2rem;
+            background: rgba(10, 10, 26, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .top-bar a {
+            color: #00d2ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: #8a2be2;
+        }
+
+        .top-bar .brand {
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero .badge {
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border: 1px solid rgba(0, 210, 255, 0.4);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: #00d2ff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 0.95rem;
+            color: #8a8a9a;
+            max-width: 700px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+
+        /* Overview cards */
+        .overview {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .overview-card {
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 16px;
+            padding: 1.8rem;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .overview-card:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .overview-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .overview-card h3 {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .overview-card p {
+            color: #8a8a9a;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .overview-card .score-display {
+            font-size: 2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-top: 0.5rem;
+        }
+
+        /* Final Score Card */
+        .final-score {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .final-score-card {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.1), rgba(138, 43, 226, 0.1));
+            border: 2px solid rgba(0, 210, 255, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .final-score-card h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .final-score-card .big-score {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .final-score-card .max-score {
+            color: #6a6a7a;
+            font-size: 1.2rem;
+        }
+
+        /* Identity Form */
+        .identity-section {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .identity-card {
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .identity-card h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .identity-card h3 .icon {
+            font-size: 1.5rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group label .required {
+            color: #ff4757;
+        }
+
+        .form-group input,
+        .form-group select {
+            padding: 0.8rem 1rem;
+            background: rgba(10, 10, 26, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 10px;
+            color: #e0e0e0;
+            font-size: 0.9rem;
+            font-family: inherit;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: rgba(0, 210, 255, 0.5);
+            box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.1);
+        }
+
+        .warning-box {
+            margin-top: 1.5rem;
+            padding: 1rem 1.2rem;
+            background: rgba(255, 165, 2, 0.08);
+            border-left: 3px solid #ffa502;
+            border-radius: 0 10px 10px 0;
+            font-size: 0.85rem;
+            color: #c0c0d0;
+        }
+
+        .warning-box strong {
+            color: #ffa502;
+        }
+
+        /* Sections */
+        .section {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(138, 43, 226, 0.2);
+        }
+
+        .section-header .letter {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #fff;
+        }
+
+        .section-header .info h2 {
+            font-size: 1.4rem;
+            color: #fff;
+        }
+
+        .section-header .info p {
+            color: #8a8a9a;
+            font-size: 0.85rem;
+        }
+
+        /* Question card */
+        .question-card {
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .question-card:hover {
+            border-color: rgba(0, 210, 255, 0.3);
+        }
+
+        .question-card.correct {
+            border-color: rgba(46, 213, 115, 0.5);
+            background: rgba(46, 213, 115, 0.05);
+        }
+
+        .question-card.incorrect {
+            border-color: rgba(255, 71, 87, 0.5);
+            background: rgba(255, 71, 87, 0.05);
+        }
+
+        .question-number {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: #00d2ff;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .question-text {
+            font-size: 1rem;
+            color: #fff;
+            margin-bottom: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            padding: 0.9rem 1.2rem;
+            background: rgba(10, 10, 26, 0.5);
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .option:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            background: rgba(0, 210, 255, 0.05);
+        }
+
+        .option input[type="radio"] {
+            margin-top: 0.2rem;
+            accent-color: #00d2ff;
+        }
+
+        .option label {
+            flex: 1;
+            cursor: pointer;
+            color: #c0c0d0;
+            font-size: 0.9rem;
+        }
+
+        .option.selected {
+            border-color: rgba(0, 210, 255, 0.5);
+            background: rgba(0, 210, 255, 0.08);
+        }
+
+        .option.correct-answer {
+            border-color: rgba(46, 213, 115, 0.6);
+            background: rgba(46, 213, 115, 0.1);
+        }
+
+        .option.wrong-answer {
+            border-color: rgba(255, 71, 87, 0.6);
+            background: rgba(255, 71, 87, 0.1);
+        }
+
+        .feedback {
+            margin-top: 1rem;
+            padding: 0.8rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            display: none;
+        }
+
+        .feedback.show {
+            display: block;
+        }
+
+        .feedback.correct {
+            background: rgba(46, 213, 115, 0.1);
+            border-left: 3px solid #2ed573;
+            color: #2ed573;
+        }
+
+        .feedback.incorrect {
+            background: rgba(255, 71, 87, 0.1);
+            border-left: 3px solid #ff4757;
+            color: #ff4757;
+        }
+
+        /* Essay */
+        .essay-textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 1rem;
+            background: rgba(10, 10, 26, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 10px;
+            color: #e0e0e0;
+            font-size: 0.9rem;
+            font-family: inherit;
+            resize: vertical;
+            transition: all 0.3s;
+        }
+
+        .essay-textarea:focus {
+            outline: none;
+            border-color: rgba(0, 210, 255, 0.5);
+            box-shadow: 0 0 0 3px rgba(0, 210, 255, 0.1);
+        }
+
+        .word-count {
+            text-align: right;
+            font-size: 0.75rem;
+            color: #6a6a7a;
+            margin-top: 0.5rem;
+        }
+
+        /* Action buttons */
+        .actions {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 0.9rem 1.8rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            color: #fff;
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 210, 255, 0.3);
+        }
+
+        .btn-secondary {
+            background: rgba(20, 20, 40, 0.8);
+            color: #00d2ff;
+            border: 1px solid rgba(0, 210, 255, 0.3);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(0, 210, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-danger {
+            background: rgba(255, 71, 87, 0.1);
+            color: #ff4757;
+            border: 1px solid rgba(255, 71, 87, 0.3);
+        }
+
+        .btn-danger:hover {
+            background: rgba(255, 71, 87, 0.2);
+        }
+
+        /* Result panel */
+        .result-panel {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            display: none;
+        }
+
+        .result-panel.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(138, 43, 226, 0.08));
+            border: 2px solid rgba(0, 210, 255, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .result-card h3 {
+            text-align: center;
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .result-score-big {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .result-score-big .score {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .result-score-big .max {
+            color: #6a6a7a;
+            font-size: 1.5rem;
+        }
+
+        .result-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .result-detail-item {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .result-detail-item .label {
+            font-size: 0.75rem;
+            color: #6a6a7a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.3rem;
+        }
+
+        .result-detail-item .value {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #00d2ff;
+        }
+
+        .result-student-info {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+        }
+
+        .result-student-info .row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(138, 43, 226, 0.1);
+        }
+
+        .result-student-info .row:last-child {
+            border-bottom: none;
+        }
+
+        .result-student-info .label {
+            color: #8a8a9a;
+            font-size: 0.85rem;
+        }
+
+        .result-student-info .value {
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Chapter navigation */
+        .chapter-nav {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 12px;
+            text-decoration: none;
+            color: #e0e0e0;
+            transition: all 0.3s;
+            min-width: 200px;
+        }
+
+        .nav-btn:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .nav-btn .nav-label {
+            font-size: 0.7rem;
+            color: #6a6a7a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav-btn .nav-title {
+            font-size: 0.9rem;
+            color: #00d2ff;
+            font-weight: 600;
+        }
+
+        .nav-btn.next {
+            text-align: right;
+            margin-left: auto;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            background: rgba(10, 10, 26, 0.8);
+            margin-top: 3rem;
+        }
+
+        footer .footer-brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        footer p {
+            color: #6a6a7a;
+            font-size: 0.8rem;
+            margin: 0.3rem 0;
+        }
+
+        footer a {
+            color: #00d2ff;
+            text-decoration: none;
+        }
+
+        /* Trophy animation */
+        .trophy {
+            font-size: 4rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            animation: bounce 1s ease infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .overview { grid-template-columns: 1fr; }
+            .form-grid { grid-template-columns: 1fr; }
+            .result-details { grid-template-columns: 1fr; }
+            .nav-btn { min-width: 100%; }
+            .actions { flex-direction: column; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <a href="1.html">← Kembali ke Bab 1</a>
+        <div class="brand">AI · GEN Z · UJI FORMATIF</div>
+        <a href="index.html">Daftar Isi</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <span class="badge">UJI FORMATIF · BAB 1</span>
+        <h1>Pengantar: Era Kecerdasan Buatan dan Generasi Z</h1>
+        <p class="subtitle">Materi: Pengertian AI & Gen Z, hakikat kecerdasan buatan, dimensi, komponen, ruang lingkup, fungsi & peran, serta urgensi mempelajari AI di era digital</p>
+    </section>
+
+    <!-- Overview -->
+    <div class="overview">
+        <div class="overview-card">
+            <div class="icon">📋</div>
+            <h3>Bagian A: Pilihan Ganda</h3>
+            <p>10 soal · skor 10/soal · total 100</p>
+            <div class="score-display" id="pgScoreDisplay">0</div>
+        </div>
+        <div class="overview-card">
+            <div class="icon">✍️</div>
+            <h3>Bagian B: Essay</h3>
+            <p>5 soal · skor 20/soal · total 100</p>
+            <div class="score-display" id="essayScoreDisplay">0</div>
+        </div>
+    </div>
+
+    <!-- Final Score -->
+    <div class="final-score">
+        <div class="final-score-card">
+            <h3>🏆 Skor Akhir</h3>
+            <div class="big-score"><span id="finalScore">0</span><span class="max-score">/ 200</span></div>
+        </div>
+    </div>
+
+    <!-- Identity Form -->
+    <div class="identity-section">
+        <div class="identity-card">
+            <h3><span class="icon">📋</span> Identitas Siswa</h3>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Nama Lengkap <span class="required">*</span></label>
+                    <input type="text" id="nama" placeholder="Masukkan nama lengkap">
+                </div>
+                <div class="form-group">
+                    <label>NIS <span class="required">*</span></label>
+                    <input type="text" id="nis" placeholder="Nomor Induk Siswa">
+                </div>
+                <div class="form-group">
+                    <label>📅 Tanggal Ujian</label>
+                    <input type="date" id="tanggal">
+                </div>
+                <div class="form-group">
+                    <label>Kelas <span class="required">*</span></label>
+                    <select id="kelas">
+                        <option value="">Pilih Kelas</option>
+                        <option>X IPA 1</option>
+                        <option>X IPA 2</option>
+                        <option>X IPA 3</option>
+                        <option>XI IPA 1</option>
+                        <option>XI IPA 2</option>
+                        <option>XI IPA 3</option>
+                        <option>XII IPA 1</option>
+                        <option>XII IPA 2</option>
+                        <option>XII IPA 3</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Mata Pelajaran</label>
+                    <select id="mapel">
+                        <option>Informatika</option>
+                        <option>Teknologi Informasi</option>
+                        <option>Pemrograman</option>
+                        <option>Literasi Digital</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Semester</label>
+                    <select id="semester">
+                        <option>Pilih Semester</option>
+                        <option>Semester 1 (Ganjil)</option>
+                        <option>Semester 2 (Genap)</option>
+                        <option>Semester 3 (Ganjil)</option>
+                        <option>Semester 4 (Genap)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="warning-box">
+                ⚠️ <strong>Perhatian:</strong> Harap selesaikan semua 10 soal pilihan ganda dan 5 soal essay dengan teliti! Isi <strong>Nama Lengkap</strong> dan <strong>NIS</strong> terlebih dahulu sebelum mengerjakan.
+            </div>
+        </div>
+    </div>
+
+    <!-- Section A: Pilihan Ganda -->
+    <div class="section" id="sectionPG">
+        <div class="section-header">
+            <div class="letter">A</div>
+            <div class="info">
+                <h2>Pilihan Ganda</h2>
+                <p>10 soal · skor 10 per soal</p>
+            </div>
+        </div>
+
+        <!-- Soal 1 -->
+        <div class="question-card" data-correct="B">
+            <div class="question-number">Soal 1</div>
+            <div class="question-text">Kecerdasan Buatan (AI) dalam konteks ilmu komputer didefinisikan sebagai simulasi kecerdasan manusia ke dalam mesin. Kemampuan AI yang memungkinkannya belajar dari data tanpa diprogram secara eksplisit untuk setiap tugas disebut…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q1" id="q1a" value="A"><label for="q1a">Computer Vision — kemampuan AI mengenali gambar</label></div>
+                <div class="option"><input type="radio" name="q1" id="q1b" value="B"><label for="q1b">Machine Learning — kemampuan AI belajar dari data</label></div>
+                <div class="option"><input type="radio" name="q1" id="q1c" value="C"><label for="q1c">Natural Language Processing — kemampuan AI memahami bahasa</label></div>
+                <div class="option"><input type="radio" name="q1" id="q1d" value="D"><label for="q1d">Big Data Analytics — kemampuan AI mengolah data masif</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 2 -->
+        <div class="question-card" data-correct="C">
+            <div class="question-number">Soal 2</div>
+            <div class="question-text">Generasi Z disebut sebagai "digital natives" karena karakteristik utamanya, yaitu…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q2" id="q2a" value="A"><label for="q2a">Lahir sebelum era internet dan baru mengenal teknologi di usia dewasa</label></div>
+                <div class="option"><input type="radio" name="q2" id="q2b" value="B"><label for="q2b">Hanya menggunakan teknologi untuk keperluan hiburan semata</label></div>
+                <div class="option"><input type="radio" name="q2" id="q2c" value="C"><label for="q2c">Tumbuh berdampingan dengan internet, smartphone, dan kini kecerdasan buatan sejak dini</label></div>
+                <div class="option"><input type="radio" name="q2" id="q2d" value="D"><label for="q2d">Menolak penggunaan teknologi digital dan lebih memilih cara konvensional</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 3 -->
+        <div class="question-card" data-correct="A">
+            <div class="question-number">Soal 3</div>
+            <div class="question-text">Teknologi yang memungkinkan ChatGPT dan Gemini memahami, menafsirkan, serta menghasilkan bahasa manusia seperti percakapan alami disebut…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q3" id="q3a" value="A"><label for="q3a">Natural Language Processing (NLP)</label></div>
+                <div class="option"><input type="radio" name="q3" id="q3b" value="B"><label for="q3b">Computer Vision</label></div>
+                <div class="option"><input type="radio" name="q3" id="q3c" value="C"><label for="q3c">Algoritma Rekomendasi</label></div>
+                <div class="option"><input type="radio" name="q3" id="q3d" value="D"><label for="q3d">Big Data Processing</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 4 -->
+        <div class="question-card" data-correct="D">
+            <div class="question-number">Soal 4</div>
+            <div class="question-text">AI Generatif seperti ChatGPT, Midjourney, dan Gemini memiliki ciri khas utama yang membedakannya dari AI konvensional, yaitu…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q4" id="q4a" value="A"><label for="q4a">Hanya mampu mengenali pola tanpa menghasilkan keluaran baru</label></div>
+                <div class="option"><input type="radio" name="q4" id="q4b" value="B"><label for="q4b">Bekerja tanpa memerlukan data pelatihan sama sekali</label></div>
+                <div class="option"><input type="radio" name="q4" id="q4c" value="C"><label for="q4c">Khusus digunakan untuk pengolahan data numerik saja</label></div>
+                <div class="option"><input type="radio" name="q4" id="q4d" value="D"><label for="q4d">Mampu menciptakan konten baru (teks, gambar, audio) yang orisinal berdasarkan pola yang dipelajari</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 5 -->
+        <div class="question-card" data-correct="B">
+            <div class="question-number">Soal 5</div>
+            <div class="question-text">Jaringan saraf tiruan yang menjadi fondasi deep learning dan AI generatif modern terinspirasi dari cara kerja…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q5" id="q5a" value="A"><label for="q5a">Sistem peredaran darah manusia</label></div>
+                <div class="option"><input type="radio" name="q5" id="q5b" value="B"><label for="q5b">Otak manusia dengan neuron-neuron yang saling terhubung</label></div>
+                <div class="option"><input type="radio" name="q5" id="q5c" value="C"><label for="q5c">Struktur DNA dalam sel biologis</label></div>
+                <div class="option"><input type="radio" name="q5" id="q5d" value="D"><label for="q5d">Jaringan internet global (world wide web)</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 6 -->
+        <div class="question-card" data-correct="C">
+            <div class="question-number">Soal 6</div>
+            <div class="question-text">Ketika chatbot AI menjadi teman bicara, konselor, dan "sahabat virtual" bagi remaja yang merasa kesepian, hal ini merupakan contoh peran AI dalam…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q6" id="q6a" value="A"><label for="q6a">Dimensi pendidikan</label></div>
+                <div class="option"><input type="radio" name="q6" id="q6b" value="B"><label for="q6b">Dimensi kreativitas</label></div>
+                <div class="option"><input type="radio" name="q6" id="q6c" value="C"><label for="q6c">Dimensi sosial</label></div>
+                <div class="option"><input type="radio" name="q6" id="q6d" value="D"><label for="q6d">Dimensi karier</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 7 -->
+        <div class="question-card" data-correct="A">
+            <div class="question-number">Soal 7</div>
+            <div class="question-text">Dalam perbandingan perspektif teknologi dan sosial-etis, ukuran keberhasilan AI menurut perspektif sosial-etis adalah…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q7" id="q7a" value="A"><label for="q7a">Kesejahteraan, kemandirian berpikir, dan etika pengguna</label></div>
+                <div class="option"><input type="radio" name="q7" id="q7b" value="B"><label for="q7b">Kecepatan pemrosesan dan skalabilitas sistem</label></div>
+                <div class="option"><input type="radio" name="q7" id="q7c" value="C"><label for="q7c">Presisi algoritma dan akurasi prediksi</label></div>
+                <div class="option"><input type="radio" name="q7" id="q7d" value="D"><label for="q7d">Jumlah pengguna aktif dan profit perusahaan</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 8 -->
+        <div class="question-card" data-correct="D">
+            <div class="question-number">Soal 8</div>
+            <div class="question-text">Algoritma rekomendasi AI yang mengatur konten di TikTok, YouTube, dan Instagram sehingga membentuk selera dan preferensi Gen Z merupakan contoh fungsi AI sebagai…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q8" id="q8a" value="A"><label for="q8a">Asisten belajar</label></div>
+                <div class="option"><input type="radio" name="q8" id="q8b" value="B"><label for="q8b">Kreator konten</label></div>
+                <div class="option"><input type="radio" name="q8" id="q8c" value="C"><label for="q8c">Kompanion virtual</label></div>
+                <div class="option"><input type="radio" name="q8" id="q8d" value="D"><label for="q8d">Kurator konten</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 9 -->
+        <div class="question-card" data-correct="B">
+            <div class="question-number">Soal 9</div>
+            <div class="question-text">Salah satu urgensi utama Generasi Z mempelajari AI secara kritis adalah untuk menjaga "kedaulatan intelektual". Makna frasa ini adalah…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q9" id="q9a" value="A"><label for="q9a">Menghindari sama sekali penggunaan AI dalam kehidupan sehari-hari</label></div>
+                <div class="option"><input type="radio" name="q9" id="q9b" value="B"><label for="q9b">Menjadi pelaku aktif yang memahami dan mengarahkan teknologi, bukan sekadar pengguna pasif</label></div>
+                <div class="option"><input type="radio" name="q9" id="q9c" value="C"><label for="q9c">Mengandalkan AI sepenuhnya untuk setiap keputusan intelektual</label></div>
+                <div class="option"><input type="radio" name="q9" id="q9d" value="D"><label for="q9d">Membuat AI sendiri tanpa bantuan siapa pun</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Soal 10 -->
+        <div class="question-card" data-correct="C">
+            <div class="question-number">Soal 10</div>
+            <div class="question-text">Bahan bakar utama yang digunakan untuk melatih model-model kecerdasan buatan modern dalam jumlah masif disebut…</div>
+            <div class="options">
+                <div class="option"><input type="radio" name="q10" id="q10a" value="A"><label for="q10a">Listrik dari sumber energi terbarukan</label></div>
+                <div class="option"><input type="radio" name="q10" id="q10b" value="B"><label for="q10b">Algoritma rekursif</label></div>
+                <div class="option"><input type="radio" name="q10" id="q10c" value="C"><label for="q10c">Big Data — kumpulan data masif dari internet</label></div>
+                <div class="option"><input type="radio" name="q10" id="q10d" value="D"><label for="q10d">Kode pemrograman manual</label></div>
+            </div>
+            <div class="feedback"></div>
+        </div>
+    </div>
+
+    <!-- Section B: Essay -->
+    <div class="section" id="sectionEssay">
+        <div class="section-header">
+            <div class="letter">B</div>
+            <div class="info">
+                <h2>Essay</h2>
+                <p>5 soal · skor 20 per soal</p>
+            </div>
+        </div>
+
+        <!-- Essay 1 -->
+        <div class="question-card">
+            <div class="question-number">Essay 1</div>
+            <div class="question-text">Jelaskan pengertian Kecerdasan Buatan (AI) dan Generasi Z secara terpisah, kemudian uraikan hubungan erat antara keduanya! Mengapa Generasi Z disebut sebagai generasi pertama yang "tumbuh berdampingan" dengan AI?</div>
+            <textarea class="essay-textarea" placeholder="Tulis jawaban Anda di sini..." oninput="updateWordCount(this)"></textarea>
+            <div class="word-count">0 kata</div>
+        </div>
+
+        <!-- Essay 2 -->
+        <div class="question-card">
+            <div class="question-number">Essay 2</div>
+            <div class="question-text">Uraikan enam komponen utama AI (Machine Learning, Neural Networks, NLP, Computer Vision, Big Data, dan Algoritma Rekomendasi)! Berikan masing-masing satu contoh konkret penerapannya dalam kehidupan sehari-hari Generasi Z!</div>
+            <textarea class="essay-textarea" placeholder="Tulis jawaban Anda di sini..." oninput="updateWordCount(this)"></textarea>
+            <div class="word-count">0 kata</div>
+        </div>
+
+        <!-- Essay 3 -->
+        <div class="question-card">
+            <div class="question-number">Essay 3</div>
+            <div class="question-text">Analisislah perbedaan mendasar antara perspektif teknologi dan perspektif sosial-etis dalam memandang peran AI bagi Generasi Z! Jelaskan minimal 4 aspek perbedaan dengan contoh konkret!</div>
+            <textarea class="essay-textarea" placeholder="Tulis jawaban Anda di sini..." oninput="updateWordCount(this)"></textarea>
+            <div class="word-count">0 kata</div>
+        </div>
+
+        <!-- Essay 4 -->
+        <div class="question-card">
+            <div class="question-number">Essay 4</div>
+            <div class="question-text">Sebutkan dan jelaskan enam dimensi AI dalam kehidupan Generasi Z (pendidikan, kreativitas, sosial, hiburan, identitas, dan karier)! Pilih dua dimensi yang menurut Anda paling berpengaruh, dan berikan alasan mengapa!</div>
+            <textarea class="essay-textarea" placeholder="Tulis jawaban Anda di sini..." oninput="updateWordCount(this)"></textarea>
+            <div class="word-count">0 kata</div>
+        </div>
+
+        <!-- Essay 5 -->
+        <div class="question-card">
+            <div class="question-number">Essay 5</div>
+            <div class="question-text">"Generasi yang tidak memahami teknologi yang menghidupinya adalah generasi yang dipermainkan oleh teknologi tersebut." Jelaskan makna kutipan tersebut! Hubungkan dengan minimal 4 alasan strategis mengapa Generasi Z harus mempelajari AI secara kritis di era digital saat ini!</div>
+            <textarea class="essay-textarea" placeholder="Tulis jawaban Anda di sini..." oninput="updateWordCount(this)"></textarea>
+            <div class="word-count">0 kata</div>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+        <button class="btn btn-primary" onclick="submitQuiz()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button class="btn btn-secondary" onclick="downloadPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-secondary" onclick="downloadScore()">📄 UNDUH SKOR (TXT)</button>
+        <button class="btn btn-danger" onclick="resetQuiz()">🔄 MULAI ULANG</button>
+    </div>
+
+    <!-- Result Panel -->
+    <div class="result-panel" id="resultPanel">
+        <div class="result-card">
+            <div class="trophy">🏆</div>
+            <h3>Hasil Uji Formatif</h3>
+            <div class="result-score-big">
+                <span class="score" id="resultFinalScore">0</span>
+                <span class="max">/ 200</span>
+            </div>
+            <div class="result-details">
+                <div class="result-detail-item">
+                    <div class="label">📋 Skor PG</div>
+                    <div class="value" id="resultPG">0/100</div>
+                </div>
+                <div class="result-detail-item">
+                    <div class="label">✍️ Skor Essay</div>
+                    <div class="value" id="resultEssay">0/100</div>
+                </div>
+            </div>
+            <div class="result-student-info">
+                <div class="row"><span class="label">👤 Nama</span><span class="value" id="resultNama">—</span></div>
+                <div class="row"><span class="label">🆔 NIS</span><span class="value" id="resultNIS">—</span></div>
+                <div class="row"><span class="label">🏫 Kelas</span><span class="value" id="resultKelas">—</span></div>
+                <div class="row"><span class="label">📅 Tanggal</span><span class="value" id="resultTanggal">—</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter Navigation -->
+    <div class="chapter-nav">
+        <a href="1.html" class="nav-btn">
+            <span style="font-size: 1.3rem;">←</span>
+            <div>
+                <div class="nav-label">Kembali</div>
+                <div class="nav-title">Bab 1: Pengantar Era AI & Gen Z</div>
+            </div>
+        </a>
+        <a href="2.html" class="nav-btn next">
+            <div>
+                <div class="nav-label">Selanjutnya →</div>
+                <div class="nav-title">Bab 2: Sejarah Singkat Perkembangan AI</div>
+            </div>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">Initial F</div>
+        <p>© 2026 · Initial F</p>
+        <p>Suzuran School · Hak Cipta Dilindungi Undang-Undang</p>
+        <p><a href="mailto:f_06@gmail.com">f_06@gmail.com</a></p>
+        <p style="margin-top: 1rem;"><a href="index.html">🎬 Video Sinopsis Buku</a> · <a href="#">🛒 Beli Buku</a></p>
+    </footer>
+
+    <script>
+        // Word count for essay
+        function updateWordCount(textarea) {
+            const words = textarea.value.trim().split(/\s+/).filter(w => w.length > 0).length;
+            textarea.nextElementSibling.textContent = words + ' kata';
+        }
+
+        // Option selection styling
+        document.querySelectorAll('.option').forEach(option => {
+            option.addEventListener('click', function() {
+                const radio = this.querySelector('input[type="radio"]');
+                const name = radio.name;
+                document.querySelectorAll(`input[name="${name}"]`).forEach(r => {
+                    r.closest('.option').classList.remove('selected');
+                });
+                radio.checked = true;
+                this.classList.add('selected');
+            });
+        });
+
+        // Submit quiz
+        function submitQuiz() {
+            const nama = document.getElementById('nama').value.trim();
+            const nis = document.getElementById('nis').value.trim();
+            
+            if (!nama || !nis) {
+                alert('⚠️ Harap isi Nama Lengkap dan NIS terlebih dahulu!');
+                return;
+            }
+
+            let pgScore = 0;
+            let pgCorrect = 0;
+
+            // Grade PG
+            for (let i = 1; i <= 10; i++) {
+                const card = document.querySelector(`.question-card[data-correct]`);
+                const allCards = document.querySelectorAll('#sectionPG .question-card');
+                const currentCard = allCards[i-1];
+                const correctAnswer = currentCard.getAttribute('data-correct');
+                const selected = currentCard.querySelector(`input[name="q${i}"]:checked`);
+                const feedback = currentCard.querySelector('.feedback');
+
+                currentCard.classList.remove('correct', 'incorrect');
+                currentCard.querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('correct-answer', 'wrong-answer');
+                });
+
+                if (selected) {
+                    if (selected.value === correctAnswer) {
+                        pgScore += 10;
+                        pgCorrect++;
+                        currentCard.classList.add('correct');
+                        selected.closest('.option').classList.add('correct-answer');
+                        feedback.className = 'feedback show correct';
+                        feedback.textContent = '✓ Benar! Jawaban Anda tepat.';
+                    } else {
+                        currentCard.classList.add('incorrect');
+                        selected.closest('.option').classList.add('wrong-answer');
+                        const correctOpt = currentCard.querySelector(`input[value="${correctAnswer}"]`).closest('.option');
+                        correctOpt.classList.add('correct-answer');
+                        feedback.className = 'feedback show incorrect';
+                        feedback.textContent = `✗ Salah. Jawaban yang benar: ${correctAnswer}`;
+                    }
+                } else {
+                    currentCard.classList.add('incorrect');
+                    const correctOpt = currentCard.querySelector(`input[value="${correctAnswer}"]`).closest('.option');
+                    correctOpt.classList.add('correct-answer');
+                    feedback.className = 'feedback show incorrect';
+                    feedback.textContent = `✗ Tidak dijawab. Jawaban yang benar: ${correctAnswer}`;
+                }
+            }
+
+            // Grade Essay (based on word count heuristic)
+            let essayScore = 0;
+            const essays = document.querySelectorAll('#sectionEssay .question-card');
+            essays.forEach((card, idx) => {
+                const textarea = card.querySelector('textarea');
+                const text = textarea.value.trim();
+                const words = text.split(/\s+/).filter(w => w.length > 0).length;
+                
+                let score = 0;
+                if (words >= 150) score = 20;
+                else if (words >= 100) score = 16;
+                else if (words >= 60) score = 12;
+                else if (words >= 30) score = 8;
+                else if (words > 0) score = 4;
+                else score = 0;
+                
+                essayScore += score;
+            });
+
+            const finalScore = pgScore + essayScore;
+
+            // Update displays
+            document.getElementById('pgScoreDisplay').textContent = pgScore;
+            document.getElementById('essayScoreDisplay').textContent = essayScore;
+            document.getElementById('finalScore').textContent = finalScore;
+
+            // Update result panel
+            document.getElementById('resultFinalScore').textContent = finalScore;
+            document.getElementById('resultPG').textContent = pgScore + '/100';
+            document.getElementById('resultEssay').textContent = essayScore + '/100';
+            document.getElementById('resultNama').textContent = nama;
+            document.getElementById('resultNIS').textContent = nis;
+            document.getElementById('resultKelas').textContent = document.getElementById('kelas').value || '—';
+            document.getElementById('resultTanggal').textContent = document.getElementById('tanggal').value || new Date().toLocaleDateString('id-ID');
+
+            document.getElementById('resultPanel').classList.add('show');
+            document.getElementById('resultPanel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Download PDF (simulated - creates printable view)
+        function downloadPDF() {
+            const nama = document.getElementById('nama').value.trim() || 'Siswa';
+            const content = generateReport();
+            const blob = new Blob([content], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Uji-Formatif-Bab1-${nama.replace(/\s+/g, '-')}.html`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Download score as TXT
+        function downloadScore() {
+            const nama = document.getElementById('nama').value.trim() || 'Siswa';
+            const nis = document.getElementById('nis').value.trim() || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const tanggal = document.getElementById('tanggal').value || new Date().toLocaleDateString('id-ID');
+            const pgScore = document.getElementById('pgScoreDisplay').textContent;
+            const essayScore = document.getElementById('essayScoreDisplay').textContent;
+            const finalScore = document.getElementById('finalScore').textContent;
+
+            let content = `HASIL UJI FORMATIF - BAB 1\n`;
+            content += `Perkembangan Penggunaan AI pada Generasi Z serta Dampak Negatifnya\n`;
+            content += `==================================================\n\n`;
+            content += `Nama     : ${nama}\n`;
+            content += `NIS      : ${nis}\n`;
+            content += `Kelas    : ${kelas}\n`;
+            content += `Tanggal  : ${tanggal}\n\n`;
+            content += `SKOR:\n`;
+            content += `  Pilihan Ganda : ${pgScore} / 100\n`;
+            content += `  Essay         : ${essayScore} / 100\n`;
+            content += `  TOTAL         : ${finalScore} / 200\n\n`;
+            content += `==================================================\n`;
+            content += `Penulis: Initial F | Suzuran School | f_06@gmail.com\n`;
+            content += `© 2026 - Hak Cipta Dilindungi\n`;
+
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Skor-UjiFormatif-Bab1-${nama.replace(/\s+/g, '-')}.txt`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Generate HTML report
+        function generateReport() {
+            const nama = document.getElementById('nama').value.trim() || 'Siswa';
+            const nis = document.getElementById('nis').value.trim() || '-';
+            const kelas = document.getElementById('kelas').value || '-';
+            const tanggal = document.getElementById('tanggal').value || new Date().toLocaleDateString('id-ID');
+            const pgScore = document.getElementById('pgScoreDisplay').textContent;
+            const essayScore = document.getElementById('essayScoreDisplay').textContent;
+            const finalScore = document.getElementById('finalScore').textContent;
+
+            let essays = '';
+            document.querySelectorAll('#sectionEssay .question-card').forEach((card, idx) => {
+                const q = card.querySelector('.question-text').textContent;
+                const a = card.querySelector('textarea').value || '(Tidak dijawab)';
+                essays += `<div style="margin-bottom:20px;padding:15px;border:1px solid #ddd;border-radius:8px;"><h4>Essay ${idx+1}</h4><p><strong>Soal:</strong> ${q}</p><p><strong>Jawaban:</strong> ${a}</p></div>`;
+            });
+
+            return `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Laporan Uji Formatif - ${nama}</title>
+            <style>body{font-family:Arial,sans-serif;max-width:800px;margin:0 auto;padding:20px;color:#333;}
+            h1{color:#0066cc;border-bottom:3px solid #0066cc;padding-bottom:10px;}
+            .info{background:#f5f5f5;padding:15px;border-radius:8px;margin:20px 0;}
+            .score{background:linear-gradient(135deg,#00d2ff,#8a2be2);color:white;padding:20px;border-radius:12px;text-align:center;margin:20px 0;}
+            .score .big{font-size:3em;font-weight:bold;}</style></head><body>
+            <h1>📝 Laporan Uji Formatif Bab 1</h1>
+            <h2>Pengantar: Era Kecerdasan Buatan dan Generasi Z</h2>
+            <div class="info">
+            <p><strong>Nama:</strong> ${nama}</p>
+            <p><strong>NIS:</strong> ${nis}</p>
+            <p><strong>Kelas:</strong> ${kelas}</p>
+            <p><strong>Tanggal:</strong> ${tanggal}</p>
+            </div>
+            <div class="score"><div class="big">${finalScore}/200</div>
+            <p>PG: ${pgScore}/100 | Essay: ${essayScore}/100</p></div>
+            <h3>Jawaban Essay:</h3>${essays}
+            <footer style="margin-top:40px;padding-top:20px;border-top:1px solid #ddd;color:#666;font-size:0.9em;">
+            <p>Initial F · Suzuran School · f_06@gmail.com</p>
+            <p>© 2026 - Hak Cipta Dilindungi</p></footer></body></html>`;
+        }
+
+        // Reset quiz
+        function resetQuiz() {
+            if (!confirm('⚠️ Yakin ingin mengulang ujian? Semua jawaban akan dihapus.')) return;
+            
+            document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+            document.querySelectorAll('.option').forEach(o => {
+                o.classList.remove('selected', 'correct-answer', 'wrong-answer');
+            });
+            document.querySelectorAll('.question-card').forEach(c => {
+                c.classList.remove('correct', 'incorrect');
+            });
+            document.querySelectorAll('.feedback').forEach(f => {
+                f.className = 'feedback';
+                f.textContent = '';
+            });
+            document.querySelectorAll('textarea').forEach(t => {
+                t.value = '';
+                t.nextElementSibling.textContent = '0 kata';
+            });
+            
+            document.getElementById('pgScoreDisplay').textContent = '0';
+            document.getElementById('essayScoreDisplay').textContent = '0';
+            document.getElementById('finalScore').textContent = '0';
+            document.getElementById('resultPanel').classList.remove('show');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Set today's date
+        document.getElementById('tanggal').valueAsDate = new Date();
+    </script>
+
+</body>
+</html>

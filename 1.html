@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 1: Pengantar Era AI & Generasi Z | Perkembangan Penggunaan AI pada Generasi Z</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 50%, rgba(72, 0, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 210, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(138, 43, 226, 0.06) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Top bar */
+        .top-bar {
+            padding: 1rem 2rem;
+            background: rgba(10, 10, 26, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .top-bar a {
+            color: #00d2ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: #8a2be2;
+        }
+
+        /* Header */
+        .header-banner {
+            padding: 1rem 2rem;
+            background: rgba(20, 20, 40, 0.6);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .header-banner .brand {
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        .header-banner .chapter-badge {
+            font-size: 0.8rem;
+            color: #8a8a9a;
+            letter-spacing: 1px;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero .chapter-label {
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border: 1px solid rgba(0, 210, 255, 0.4);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: #00d2ff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.05rem;
+            color: #8a8a9a;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            font-style: italic;
+        }
+
+        .hero .author-info {
+            color: #6a6a7a;
+            font-size: 0.9rem;
+        }
+
+        .hero .author-info strong {
+            color: #00d2ff;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 2rem 4rem;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+            padding: 2.5rem;
+            background: rgba(20, 20, 40, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .section-label {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 1.2rem;
+        }
+
+        .section h2 {
+            font-size: 1.6rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section p {
+            color: #c0c0d0;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        /* Definition boxes */
+        .definition-box {
+            background: rgba(10, 10, 26, 0.6);
+            border-left: 3px solid #00d2ff;
+            padding: 1.2rem 1.5rem;
+            margin: 1.2rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .definition-box .def-label {
+            font-size: 0.7rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-weight: 700;
+        }
+
+        .definition-box .def-title {
+            font-size: 1.05rem;
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .definition-box p {
+            color: #a0a0b0;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Perspective boxes */
+        .perspective-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1.5rem 0;
+        }
+
+        .perspective-box {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(138, 43, 226, 0.2);
+        }
+
+        .perspective-box .p-num {
+            font-size: 0.75rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .perspective-box h4 {
+            color: #fff;
+            font-size: 1rem;
+            margin: 0.5rem 0;
+        }
+
+        .perspective-box p {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            margin: 0;
+        }
+
+        /* Feature grid */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .feature-card {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .feature-card .icon {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .feature-card h4 {
+            color: #fff;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            font-size: 0.82rem;
+            color: #8a8a9a;
+            margin: 0;
+        }
+
+        /* Concept key */
+        .concept-key {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(138, 43, 226, 0.08));
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+        }
+
+        .concept-key .ck-label {
+            font-size: 0.7rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .concept-key p {
+            color: #e0e0e0;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .concept-key strong {
+            color: #00d2ff;
+        }
+
+        /* Quote */
+        .quote-box {
+            background: rgba(138, 43, 226, 0.08);
+            border-left: 3px solid #8a2be2;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+            color: #b0b0c0;
+        }
+
+        .quote-box .quote-source {
+            display: block;
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+            color: #8a2be2;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Reflection */
+        .reflection-box {
+            background: rgba(255, 165, 2, 0.08);
+            border-left: 3px solid #ffa502;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .reflection-box .ref-label {
+            font-size: 0.7rem;
+            color: #ffa502;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .reflection-box p {
+            color: #c0c0d0;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: rgba(10, 10, 26, 0.6);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.15), rgba(138, 43, 226, 0.15));
+            color: #00d2ff;
+            padding: 1rem;
+            text-align: left;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            color: #c0c0d0;
+            font-size: 0.88rem;
+            vertical-align: top;
+        }
+
+        .comparison-table tr:hover td {
+            background: rgba(0, 210, 255, 0.03);
+        }
+
+        /* Video button */
+        .video-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.7rem 1.5rem;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            color: #00d2ff;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .video-btn:hover {
+            background: rgba(0, 210, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Keywords */
+        .keywords-section {
+            background: rgba(20, 20, 40, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .keywords-section h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+        }
+
+        .keywords-section h3 span {
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .keyword-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .keyword-tag {
+            padding: 0.4rem 1rem;
+            background: rgba(0, 210, 255, 0.08);
+            border: 1px solid rgba(0, 210, 255, 0.25);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: #00d2ff;
+            font-weight: 600;
+        }
+
+        .quote-arabic {
+            font-size: 1.5rem;
+            color: #8a2be2;
+            margin: 1.5rem 0 0.5rem;
+            direction: rtl;
+            font-family: 'Traditional Arabic', serif;
+        }
+
+        .quote-translation {
+            font-style: italic;
+            color: #a0a0b0;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .quote-ref {
+            color: #6a6a7a;
+            font-size: 0.8rem;
+        }
+
+        /* Quiz section */
+        .quiz-section {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(138, 43, 226, 0.08));
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .quiz-section .quiz-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-section h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 0.8rem;
+        }
+
+        .quiz-section p {
+            color: #a0a0b0;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        .quiz-btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .quiz-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 210, 255, 0.3);
+        }
+
+        /* Navigation */
+        .chapter-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 12px;
+            text-decoration: none;
+            color: #e0e0e0;
+            transition: all 0.3s;
+            min-width: 200px;
+        }
+
+        .nav-btn:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .nav-btn .nav-label {
+            font-size: 0.7rem;
+            color: #6a6a7a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav-btn .nav-title {
+            font-size: 0.9rem;
+            color: #00d2ff;
+            font-weight: 600;
+        }
+
+        .nav-btn.next {
+            text-align: right;
+            margin-left: auto;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: #14142a;
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+        }
+
+        .modal .close-btn {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: #8a8a9a;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal h3 {
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .modal p {
+            color: #a0a0b0;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            background: rgba(10, 10, 26, 0.8);
+        }
+
+        footer .footer-brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        footer p {
+            color: #6a6a7a;
+            font-size: 0.8rem;
+            margin: 0.3rem 0;
+        }
+
+        footer a {
+            color: #00d2ff;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .perspective-grid { grid-template-columns: 1fr; }
+            .section { padding: 1.5rem; }
+            .nav-btn { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <a href="index.html">← Daftar Isi</a>
+    </div>
+
+    <!-- Header Banner -->
+    <div class="header-banner">
+        <div class="brand">AI · GEN Z · DAMPAK</div>
+        <div class="chapter-badge">Bab 1 dari 12</div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <span class="chapter-label">Bab 01 · Pengantar</span>
+        <h1>Pengantar: Era Kecerdasan Buatan dan Generasi Z</h1>
+        <p class="subtitle">Memahami konteks lahirnya AI modern dan mengapa Generasi Z menjadi generasi pertama yang tumbuh berdampingan dengan algoritma cerdas sejak dini — sebuah revolusi yang mengubah cara belajar, berkarya, dan berinteraksi.</p>
+        <p class="author-info"><strong>Initial F</strong> · Suzuran School</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <!-- Section A -->
+        <div class="section">
+            <div class="section-label">A</div>
+            <h2>Pengertian AI dan Generasi Z</h2>
+            <p>Kecerdasan Buatan (<em>Artificial Intelligence</em>/AI) dan Generasi Z adalah dua entitas yang kini tak terpisahkan dalam lanskap peradaban digital. Memahami keduanya secara terpisah maupun dalam relasinya merupakan langkah awal yang krusial sebelum menelusuri dampak-dampak yang ditimbulkannya.</p>
+            <p>Dalam perspektif teknologi, AI dipandang sebagai cabang ilmu komputer yang menciptakan sistem capaz melakukan tugas-tugas yang biasanya memerlukan kecerdasan manusia. Sementara Generasi Z — mereka yang lahir antara 1997–2012 — adalah kohort demografis pertama yang sejak lahir telah "dicelupkan" ke dalam dunia digital yang semakin cerdas.</p>
+
+            <div class="definition-box">
+                <div class="def-label">📌 Definisi</div>
+                <div class="def-title">Kecerdasan Buatan (AI)</div>
+                <p>Kecerdasan Buatan adalah simulasi kecerdasan manusia ke dalam mesin yang diprogram untuk melakukan tugas-tugas seperti pembelajaran, penalaran, pengambilan keputusan, pengenalan pola, dan pemahaman bahasa alami.</p>
+            </div>
+
+            <div class="definition-box">
+                <div class="def-label">📌 Definisi</div>
+                <div class="def-title">Generasi Z (Gen Z)</div>
+                <p>Generasi Z, atau "digital natives", adalah kelompok demografis yang lahir di era internet dan teknologi digital telah menjadi bagian tak terpisahkan dari kehidupan sehari-hari. Mereka tumbuh dengan smartphone, media sosial, dan kini — kecerdasan buatan.</p>
+            </div>
+
+            <div class="perspective-grid">
+                <div class="perspective-box">
+                    <div class="p-num">1 · Perspektif Teknologi</div>
+                    <h4>AI sebagai Alat Transformasional</h4>
+                    <p>Sains komputer memandang AI sebagai evolusi logis dari komputasi — dari mesin hitung menjadi mesin yang mampu "berpikir" dan belajar dari data.</p>
+                </div>
+                <div class="perspective-box">
+                    <div class="p-num">2 · Perspektif Sosial</div>
+                    <h4>Gen Z sebagai Generasi Transisi</h4>
+                    <p>Sosiologi memandang Gen Z sebagai generasi jembatan — yang mengalami masa kanak-kanak pra-smartphone dan masa remaja pasca-ledakan AI generatif.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Pengantar AI & Gen Z</a>
+        </div>
+
+        <!-- Section B -->
+        <div class="section">
+            <div class="section-label">B</div>
+            <h2>Hakikat Kecerdasan Buatan</h2>
+            <p>Memahami hakikat AI berarti menyelami esensi mendalam mengapa teknologi ini berbeda dari semua alat yang pernah diciptakan manusia sebelumnya. AI bukan sekadar "perangkat lunak" — ia adalah sistem yang mampu belajar, beradaptasi, dan menghasilkan keluaran yang seringkali tak terduga bahkan oleh pembuatnya sendiri.</p>
+            <p>Dalam konteks peradaban, AI adalah cermin dari kecerdasan kolektif manusia — dilatih dengan data yang dihasilkan oleh miliaran manusia selama puluhan tahun. Ketika Gen Z berinteraksi dengan ChatGPT atau Gemini, mereka sebenarnya sedang berdialog dengan "gema" pemikiran umat manusia.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🧠</div>
+                    <h4>Sistem Pembelajar</h4>
+                    <p>AI modern mampu belajar dari data dan pengalaman, meningkatkan kinerjanya seiring waktu tanpa diprogram ulang secara eksplisit.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h4>Pemrosesan Masif</h4>
+                    <p>Mampu mengolah miliaran parameter dalam hitungan detik — kapasitas yang melampaui kemampuan kognitif manusia individual.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h4>Pengenalan Pola</h4>
+                    <p>AI unggul dalam mengenali pola kompleks dari data — mulai dari gambar, suara, teks, hingga perilaku manusia.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">♻️</div>
+                    <h4>Adaptif & Skalabel</h4>
+                    <p>Dapat diadaptasi untuk berbagai domain — dari pendidikan, kesehatan, seni, hingga hiburan — tanpa batas rigid.</p>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                "Generasi Z tidak hanya menggunakan AI — mereka hidup bersama AI. Ini adalah pertama kalinya dalam sejarah manusia sebuah generasi tumbuh berdampingan dengan entitas yang meniru kecerdasan mereka sendiri."
+                <span class="quote-source">— Refleksi Bab 1</span>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Hakikat AI</a>
+        </div>
+
+        <!-- Section C -->
+        <div class="section">
+            <div class="section-label">C</div>
+            <h2>Dimensi-Dimensi AI dalam Kehidupan Gen Z</h2>
+            <p>AI memiliki multidimensi yang saling berkaitan dalam kehidupan Generasi Z. Pemahaman terhadap dimensi-dimensi ini penting untuk mengapresiasi betapa dalamnya AI telah meresap ke dalam setiap aspek kehidupan remaja modern.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🎓</div>
+                    <h4>Dimensi Pendidikan</h4>
+                    <p>AI menjadi tutor pribadi, penulis esai, pemecah soal, dan asisten riset — mengubah cara Gen Z belajar dan mengerjakan tugas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎨</div>
+                    <h4>Dimensi Kreativitas</h4>
+                    <p>AI generatif menciptakan gambar, musik, video, dan puisi — mengaburkan batas antara kreator manusia dan mesin.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h4>Dimensi Sosial</h4>
+                    <p>Chatbot AI menjadi teman bicara, konselor, dan bahkan "sahabat virtual" bagi remaja yang merasa kesepian.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📱</div>
+                    <h4>Dimensi Hiburan</h4>
+                    <p>Algoritma rekomendasi AI mengatur apa yang Gen Z tonton, dengar, dan beli — membentuk selera secara halus.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧬</div>
+                    <h4>Dimensi Identitas</h4>
+                    <p>Filter AI, avatar virtual, dan persona digital membentuk cara Gen Z memandang diri mereka sendiri dan orang lain.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💼</div>
+                    <h4>Dimensi Karier</h4>
+                    <p>AI mengubah lanskap pekerjaan masa depan — memaksa Gen Z mempersiapkan keterampilan yang belum ada hari ini.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Dimensi AI</a>
+        </div>
+
+        <!-- Section D -->
+        <div class="section">
+            <div class="section-label">D</div>
+            <h2>Komponen-Komponen Utama AI</h2>
+            <p>AI yang digunakan Generasi Z sehari-hari terdiri dari beberapa komponen teknologi yang saling melengkapi. Memahami komponen-komponen ini membantu kita menyadari bahwa di balik "keajaiban" AI terdapat arsitektur teknis yang sangat kompleks.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🤖</div>
+                    <h4>Machine Learning</h4>
+                    <p>Inti dari AI modern — kemampuan mesin untuk belajar dari data tanpa diprogram eksplisit untuk setiap tugas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🕸️</div>
+                    <h4>Neural Networks</h4>
+                    <p>Jaringan saraf tiruan yang terinspirasi dari otak manusia, menjadi fondasi deep learning dan AI generatif.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📝</div>
+                    <h4>NLP (Natural Language Processing)</h4>
+                    <p>Teknologi yang memungkinkan AI memahami, menafsirkan, dan menghasilkan bahasa manusia — jantung dari ChatGPT.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👁️</div>
+                    <h4>Computer Vision</h4>
+                    <p>Kemampuan AI "melihat" dan memahami gambar/video — digunakan dalam filter, pengenalan wajah, dan konten visual.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h4>Big Data</h4>
+                    <p>Bahan bakar AI — kumpulan data masif dari internet yang digunakan untuk melatih model-model kecerdasan buatan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h4>Algoritma Rekomendasi</h4>
+                    <p>Sistem AI yang mempersonalisasi konten di TikTok, YouTube, Instagram — membentuk ekosistem digital Gen Z.</p>
+                </div>
+            </div>
+
+            <div class="concept-key">
+                <div class="ck-label">📌 Konsep Kunci</div>
+                <p><strong>AI Generatif</strong> = AI yang mampu menciptakan konten baru (teks, gambar, audio, video) yang orisinal berdasarkan pola yang dipelajari dari data pelatihan. ChatGPT, Midjourney, dan Gemini adalah contoh AI generatif yang populer di kalangan Gen Z.</p>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Komponen AI</a>
+        </div>
+
+        <!-- Section E -->
+        <div class="section">
+            <div class="section-label">E</div>
+            <h2>Ruang Lingkup Pembahasan Buku</h2>
+            <p>Ruang lingkup pembahasan buku ini mencakup berbagai aspek yang saling berkaitan antara AI dan Generasi Z. Pemahaman komprehensif terhadap ruang lingkup ini penting untuk menavigasi era digital dengan bijak dan kritis.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">📚</div>
+                    <h4>Sejarah & Evolusi AI</h4>
+                    <p>Perjalanan AI dari masa awal hingga era ChatGPT dan AI generatif yang mengubah dunia.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔍</div>
+                    <h4>Tren Penggunaan</h4>
+                    <p>Bagaimana Gen Z menggunakan AI dalam pendidikan, kreativitas, dan kehidupan sosial sehari-hari.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚠️</div>
+                    <h4>Dampak Negatif</h4>
+                    <p>Kesehatan mental, penurunan berpikir kritis, privasi, plagiarisme, dan ketergantungan digital.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚖️</div>
+                    <h4>Etika & Regulasi</h4>
+                    <p>Prinsip-prinsip etis dalam penggunaan AI dan kerangka regulasi yang melindungi pengguna muda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛡️</div>
+                    <h4>Strategi Mitigasi</h4>
+                    <p>Panduan praktis bagi Gen Z untuk menggunakan AI secara bertanggung jawab dan kritis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔮</div>
+                    <h4>Masa Depan</h4>
+                    <p>Proyeksi perkembangan AI dan implikasinya bagi Generasi Z di dekade-dekade mendatang.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Ruang Lingkup Buku</a>
+        </div>
+
+        <!-- Section F -->
+        <div class="section">
+            <div class="section-label">F</div>
+            <h2>Fungsi dan Peran AI dalam Kehidupan Gen Z</h2>
+            <p>AI telah mengambil berbagai peran strategis dalam kehidupan Generasi Z. Pemahaman terhadap fungsi-fungsi ini penting untuk menyadari betapa dalamnya AI telah terintegrasi dengan keseharian remaja modern.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h4>Fungsi Asisten Belajar</h4>
+                    <p>Menjadi tutor 24/7 yang membantu memahami konsep, mengerjakan PR, dan mempersiapkan ujian — mengubah ekosistem pendidikan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎚️</div>
+                    <h4>Fungsi Kurator Konten</h4>
+                    <p>Mengatur aliran informasi yang dikonsumsi Gen Z — menentukan apa yang viral, tren, dan relevan bagi mereka.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎨</div>
+                    <h4>Fungsi Kreator</h4>
+                    <p>Membantu menghasilkan karya seni, musik, tulisan, dan video — memperluas kemungkinan kreatif tanpa batas keterampilan teknis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h4>Fungsi Kompanion</h4>
+                    <p>Menjadi teman bicara yang selalu tersedia — mengisi ruang kosong bagi remaja yang merasa terisolasi secara sosial.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔮</div>
+                    <h4>Fungsi Prediktif</h4>
+                    <p>Memprediksi perilaku, preferensi, dan bahkan emosi pengguna — membentuk pengalaman digital yang hiper-personal.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛡️</div>
+                    <h4>Fungsi Protektif</h4>
+                    <p>Mendeteksi konten berbahaya, cyberbullying, dan ancaman digital — menjaga keamanan Gen Z di dunia maya.</p>
+                </div>
+            </div>
+
+            <div class="reflection-box">
+                <div class="ref-label">📌 Refleksi</div>
+                <p><strong>AI: Pedang Bermata Dua</strong> — Di satu sisi, AI memberdayakan Gen Z dengan akses pengetahuan dan alat kreatif yang belum pernah ada sebelumnya. Di sisi lain, ketergantungan yang tidak kritis dapat menggerogoti kemampuan berpikir mandiri, kreativitas orisinal, dan kesehatan mental. Buku ini hadir untuk menavigasi dualitas tersebut.</p>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Peran AI</a>
+        </div>
+
+        <!-- Section G -->
+        <div class="section">
+            <div class="section-label">G</div>
+            <h2>Perbandingan Perspektif: Teknologi vs Sosial-Etis</h2>
+            <p>Berikut adalah perbandingan mendasar antara perspektif teknologi (yang melihat AI sebagai alat) dan perspektif sosial-etis (yang melihat AI sebagai fenomena peradaban) dalam memandang peran AI bagi Generasi Z.</p>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Aspek</th>
+                        <th>Perspektif Teknologi</th>
+                        <th>Perspektif Sosial-Etis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Hakikat AI</strong></td>
+                        <td>Alat komputasi canggih yang memproses data</td>
+                        <td>Fenomena peradaban yang mengubah relasi manusia</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fokus Utama</strong></td>
+                        <td>Kinerja, akurasi, efisiensi algoritma</td>
+                        <td>Dampak pada psikologis, sosial, dan moral Gen Z</td>
+                    </tr>
+                    <tr>
+                        <td><td><strong>Ukuran Keberhasilan</strong></td>
+                        <td>Kecepatan, presisi, skalabilitas</td>
+                        <td>Kesejahteraan, kemandirian berpikir, etika</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pandangan thd Gen Z</strong></td>
+                        <td>Pengguna (user) yang perlu dilayani</td>
+                        <td>Subjek yang perlu diberdayakan & dilindungi</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pendekatan Risiko</strong></td>
+                        <td>Bug, bias algoritma, keamanan data</td>
+                        <td>Ketergantungan, degradasi kognitif, isolasi sosial</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tujuan Akhir</strong></td>
+                        <td>Inovasi teknologi yang lebih canggih</td>
+                        <td>Generasi yang kritis, beretika, dan berdaya</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Perbandingan Perspektif</a>
+        </div>
+
+        <!-- Section H -->
+        <div class="section">
+            <div class="section-label">H</div>
+            <h2>Urgensi Mempelajari AI bagi Generasi Z</h2>
+            <p>Di era di mana AI telah meresap ke setiap sendi kehidupan, pemahaman tentang AI bukan lagi pilihan — melainkan keharusan. Berikut adalah alasan-alasan strategis mengapa Generasi Z perlu mempelajari AI secara kritis:</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🎓</div>
+                    <h4>Kedaulatan Intelektual</h4>
+                    <p>Agar tidak menjadi "penumpang pasif" dalam revolusi AI, melainkan pelaku aktif yang memahami dan mengarahkan teknologinya.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💼</div>
+                    <h4>Kesiapan Karier</h4>
+                    <p>Dunia kerja masa depan akan didominasi AI — Gen Z yang paham AI akan memiliki keunggulan kompetitif yang signifikan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛡️</div>
+                    <h4>Proteksi Diri</h4>
+                    <p>Memahami cara kerja AI membantu Gen Z mengenali manipulasi, misinformasi, dan eksploitasi data pribadi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚖️</div>
+                    <h4>Kesadaran Etis</h4>
+                    <p>Menyadari batasan antara penggunaan yang sah dan penyalahgunaan — plagiarisme, deepfake, dan pelanggaran privasi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧠</div>
+                    <h4>Pemeliharaan Kognisi</h4>
+                    <p>Menjaga kemampuan berpikir kritis, kreatif, dan analitis dari erosi akibat ketergantungan berlebihan pada AI.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌍</div>
+                    <h4>Tanggung Jawab Peradaban</h4>
+                    <p>Gen Z akan menjadi pemimpin masa depan — keputusan mereka tentang AI akan membentuk wajah peradaban dekade mendatang.</p>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                "Generasi yang tidak memahami teknologi yang menghidupinya adalah generasi yang dipermainkan oleh teknologi tersebut. Literasi AI bukan kemewahan — ia adalah prasyarat kemerdekaan intelektual di abad ke-21."
+                <span class="quote-source">— Refleksi Penutup Bab 1</span>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Urgensi Belajar AI</a>
+        </div>
+
+        <!-- Keywords -->
+        <div class="keywords-section">
+            <h3>◆ <span>Kata Kunci Bab Ini</span></h3>
+            <div class="keyword-tags">
+                <span class="keyword-tag">Kecerdasan Buatan</span>
+                <span class="keyword-tag">Generasi Z</span>
+                <span class="keyword-tag">AI Generatif</span>
+                <span class="keyword-tag">Machine Learning</span>
+                <span class="keyword-tag">Neural Network</span>
+                <span class="keyword-tag">NLP</span>
+                <span class="keyword-tag">Digital Natives</span>
+                <span class="keyword-tag">Algoritma</span>
+                <span class="keyword-tag">Big Data</span>
+                <span class="keyword-tag">Literasi Digital</span>
+                <span class="keyword-tag">Etika AI</span>
+                <span class="keyword-tag">Dampak Sosial</span>
+            </div>
+            <div class="quote-arabic">اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِيْ خَلَقَ</div>
+            <p class="quote-translation">"Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan."</p>
+            <p class="quote-ref">— QS. Al-'Alaq [96]: 1</p>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="quiz-section">
+            <div class="quiz-icon">📝</div>
+            <h3>Uji Pemahaman Anda</h3>
+            <p>Setelah mempelajari Bab 1, ukur pemahaman Anda melalui uji formatif yang telah disiapkan. Jawab 10 pertanyaan pilihan ganda dan esai singkat.</p>
+            <a href="uji-formatif-1.html" class="quiz-btn">📝 Ikuti Uji Formatif Bab 1 →</a>
+        </div>
+
+        <!-- Chapter Navigation -->
+        <div class="chapter-nav">
+            <a href="index.html" class="nav-btn">
+                <span style="font-size: 1.3rem;">←</span>
+                <div>
+                    <div class="nav-label">Kembali</div>
+                    <div class="nav-title">ke Daftar Isi Buku</div>
+                </div>
+            </a>
+            <a href="2.html" class="nav-btn next">
+                <div>
+                    <div class="nav-label">Selanjutnya →</div>
+                    <div class="nav-title">Bab 2: Sejarah Singkat Perkembangan AI</div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal-overlay" id="videoModal">
+        <div class="modal">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <h3>🎬 Video Pembelajaran</h3>
+            <p>Video pembelajaran akan segera tersedia.<br>Hubungi penulis untuk akses konten video lengkap.</p>
+            <p style="margin-top: 1rem; color: #00d2ff;">f_06@gmail.com</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">Initial F</div>
+        <p>© 2026 · Initial F</p>
+        <p>Suzuran School · Hak Cipta Dilindungi Undang-Undang</p>
+        <p><a href="mailto:f_06@gmail.com">f_06@gmail.com</a></p>
+    </footer>
+
+    <script>
+        function openModal(e) {
+            if (e) e.preventDefault();
+            document.getElementById('videoModal').classList.add('active');
+        }
+        function closeModal() {
+            document.getElementById('videoModal').classList.remove('active');
+        }
+        document.getElementById('videoModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+    </script>
+
+</body>
+</html>
