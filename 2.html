@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 2: Sejarah Singkat Perkembangan AI | Perkembangan Penggunaan AI pada Generasi Z</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a1a;
+            color: #e0e0e0;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 50%, rgba(72, 0, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 210, 255, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(138, 43, 226, 0.06) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Top bar */
+        .top-bar {
+            padding: 1rem 2rem;
+            background: rgba(10, 10, 26, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .top-bar a {
+            color: #00d2ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: #8a2be2;
+        }
+
+        /* Header */
+        .header-banner {
+            padding: 1rem 2rem;
+            background: rgba(20, 20, 40, 0.6);
+            border-bottom: 1px solid rgba(138, 43, 226, 0.15);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .header-banner .brand {
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        .header-banner .chapter-badge {
+            font-size: 0.8rem;
+            color: #8a8a9a;
+            letter-spacing: 1px;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero .chapter-label {
+            display: inline-block;
+            padding: 0.4rem 1.2rem;
+            border: 1px solid rgba(0, 210, 255, 0.4);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: #00d2ff;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffffff, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.05rem;
+            color: #8a8a9a;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            font-style: italic;
+        }
+
+        .hero .author-info {
+            color: #6a6a7a;
+            font-size: 0.9rem;
+        }
+
+        .hero .author-info strong {
+            color: #00d2ff;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 2rem 4rem;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+            padding: 2.5rem;
+            background: rgba(20, 20, 40, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .section-label {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 1.2rem;
+        }
+
+        .section h2 {
+            font-size: 1.6rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section p {
+            color: #c0c0d0;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        /* Definition boxes */
+        .definition-box {
+            background: rgba(10, 10, 26, 0.6);
+            border-left: 3px solid #00d2ff;
+            padding: 1.2rem 1.5rem;
+            margin: 1.2rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .definition-box .def-label {
+            font-size: 0.7rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+            font-weight: 700;
+        }
+
+        .definition-box .def-title {
+            font-size: 1.05rem;
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .definition-box p {
+            color: #a0a0b0;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Perspective boxes */
+        .perspective-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1.5rem 0;
+        }
+
+        .perspective-box {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(138, 43, 226, 0.2);
+        }
+
+        .perspective-box .p-num {
+            font-size: 0.75rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .perspective-box h4 {
+            color: #fff;
+            font-size: 1rem;
+            margin: 0.5rem 0;
+        }
+
+        .perspective-box p {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            margin: 0;
+        }
+
+        /* Feature grid */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .feature-card {
+            background: rgba(10, 10, 26, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(138, 43, 226, 0.15);
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-3px);
+        }
+
+        .feature-card .icon {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .feature-card h4 {
+            color: #fff;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            font-size: 0.82rem;
+            color: #8a8a9a;
+            margin: 0;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 2.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.8rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #00d2ff, #8a2be2);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 1.5rem;
+            padding: 1.2rem 1.5rem;
+            background: rgba(10, 10, 26, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+
+        .timeline-item:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateX(5px);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.1rem;
+            top: 1.5rem;
+            width: 14px;
+            height: 14px;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+        }
+
+        .timeline-item .year {
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            color: #00d2ff;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item h4 {
+            color: #fff;
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .timeline-item p {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            margin: 0;
+        }
+
+        /* Era cards */
+        .era-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.2rem;
+            margin: 1.5rem 0;
+        }
+
+        .era-card {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.05), rgba(138, 43, 226, 0.05));
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            padding: 1.5rem;
+            border-radius: 14px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .era-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #00d2ff, #8a2be2);
+        }
+
+        .era-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 210, 255, 0.4);
+        }
+
+        .era-card .era-period {
+            font-size: 0.7rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .era-card h4 {
+            color: #fff;
+            font-size: 1.05rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .era-card p {
+            font-size: 0.85rem;
+            color: #a0a0b0;
+            margin: 0;
+        }
+
+        /* Concept key */
+        .concept-key {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(138, 43, 226, 0.08));
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+        }
+
+        .concept-key .ck-label {
+            font-size: 0.7rem;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .concept-key p {
+            color: #e0e0e0;
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .concept-key strong {
+            color: #00d2ff;
+        }
+
+        /* Quote */
+        .quote-box {
+            background: rgba(138, 43, 226, 0.08);
+            border-left: 3px solid #8a2be2;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+            color: #b0b0c0;
+        }
+
+        .quote-box .quote-source {
+            display: block;
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+            color: #8a2be2;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Reflection */
+        .reflection-box {
+            background: rgba(255, 165, 2, 0.08);
+            border-left: 3px solid #ffa502;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .reflection-box .ref-label {
+            font-size: 0.7rem;
+            color: #ffa502;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .reflection-box p {
+            color: #c0c0d0;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: rgba(10, 10, 26, 0.6);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.15), rgba(138, 43, 226, 0.15));
+            color: #00d2ff;
+            padding: 1rem;
+            text-align: left;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .comparison-table td {
+            padding: 1rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            color: #c0c0d0;
+            font-size: 0.88rem;
+            vertical-align: top;
+        }
+
+        .comparison-table tr:hover td {
+            background: rgba(0, 210, 255, 0.03);
+        }
+
+        /* Video button */
+        .video-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.7rem 1.5rem;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 50px;
+            color: #00d2ff;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .video-btn:hover {
+            background: rgba(0, 210, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Keywords */
+        .keywords-section {
+            background: rgba(20, 20, 40, 0.6);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .keywords-section h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 1.5rem;
+        }
+
+        .keywords-section h3 span {
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .keyword-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .keyword-tag {
+            padding: 0.4rem 1rem;
+            background: rgba(0, 210, 255, 0.08);
+            border: 1px solid rgba(0, 210, 255, 0.25);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: #00d2ff;
+            font-weight: 600;
+        }
+
+        .quote-arabic {
+            font-size: 1.5rem;
+            color: #8a2be2;
+            margin: 1.5rem 0 0.5rem;
+            direction: rtl;
+            font-family: 'Traditional Arabic', serif;
+        }
+
+        .quote-translation {
+            font-style: italic;
+            color: #a0a0b0;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .quote-ref {
+            color: #6a6a7a;
+            font-size: 0.8rem;
+        }
+
+        /* Quiz section */
+        .quiz-section {
+            background: linear-gradient(135deg, rgba(0, 210, 255, 0.08), rgba(138, 43, 226, 0.08));
+            border: 1px solid rgba(0, 210, 255, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .quiz-section .quiz-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-section h3 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 0.8rem;
+        }
+
+        .quiz-section p {
+            color: #a0a0b0;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        .quiz-btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .quiz-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 210, 255, 0.3);
+        }
+
+        /* Navigation */
+        .chapter-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .nav-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            background: rgba(20, 20, 40, 0.8);
+            border: 1px solid rgba(138, 43, 226, 0.2);
+            border-radius: 12px;
+            text-decoration: none;
+            color: #e0e0e0;
+            transition: all 0.3s;
+            min-width: 200px;
+        }
+
+        .nav-btn:hover {
+            border-color: rgba(0, 210, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .nav-btn .nav-label {
+            font-size: 0.7rem;
+            color: #6a6a7a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav-btn .nav-title {
+            font-size: 0.9rem;
+            color: #00d2ff;
+            font-weight: 600;
+        }
+
+        .nav-btn.next {
+            text-align: right;
+            margin-left: auto;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: #14142a;
+            border: 1px solid rgba(138, 43, 226, 0.3);
+            border-radius: 20px;
+            padding: 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+        }
+
+        .modal .close-btn {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: #8a8a9a;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal h3 {
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .modal p {
+            color: #a0a0b0;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(138, 43, 226, 0.15);
+            background: rgba(10, 10, 26, 0.8);
+        }
+
+        footer .footer-brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d2ff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        footer p {
+            color: #6a6a7a;
+            font-size: 0.8rem;
+            margin: 0.3rem 0;
+        }
+
+        footer a {
+            color: #00d2ff;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .perspective-grid { grid-template-columns: 1fr; }
+            .section { padding: 1.5rem; }
+            .nav-btn { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <a href="index.html">← Daftar Isi</a>
+    </div>
+
+    <!-- Header Banner -->
+    <div class="header-banner">
+        <div class="brand">AI · GEN Z · DAMPAK</div>
+        <div class="chapter-badge">Bab 2 dari 12</div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <span class="chapter-label">Bab 02 · Sejarah</span>
+        <h1>Sejarah Singkat Perkembangan AI</h1>
+        <p class="subtitle">Dari mimpi Alan Turing tentang mesin yang berpikir hingga ledakan AI generatif yang membanjiri kehidupan Generasi Z — sebuah perjalanan panjang penuh kejutan, kegagalan, dan kebangkitan yang mengubah wajah peradaban manusia.</p>
+        <p class="author-info"><strong>Initial F</strong> · Suzuran School</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content">
+
+        <!-- Section A -->
+        <div class="section">
+            <div class="section-label">A</div>
+            <h2>Pengertian Sejarah AI & Periodisasi</h2>
+            <p>Sejarah Kecerdasan Buatan bukanlah sekadar kronologi penemuan teknis — ia adalah narasi ambisi manusia untuk menciptakan "akal" di luar dirinya sendiri. Memahami sejarah AI berarti menyelami bagaimana ide-ide filosofis, matematis, dan komputasional berpadu selama lebih dari tujuh dekade untuk melahirkan teknologi yang kini mengubah cara Generasi Z hidup, belajar, dan berkarya.</p>
+            <p>Para sejarawan teknologi umumnya membagi sejarah AI ke dalam beberapa periode utama, masing-masing ditandai oleh semangat, pencapaian, dan tantangan yang khas. Memahami periodisasi ini penting agar Generasi Z tidak hanya menjadi "pengguna pasif" AI, melainkan memahami akar dan arah evolusi teknologi yang sedang mereka gunakan setiap hari.</p>
+
+            <div class="definition-box">
+                <div class="def-label">📌 Definisi</div>
+                <div class="def-title">Sejarah AI</div>
+                <p>Sejarah AI adalah studi kronologis tentang perkembangan gagasan, teori, dan implementasi sistem kecerdasan buatan — mulai dari konsep awal mesin berpikir pada 1950 hingga era AI generatif kontemporer yang mengubah peradaban digital.</p>
+            </div>
+
+            <div class="definition-box">
+                <div class="def-label">📌 Definisi</div>
+                <div class="def-title">Periodisasi AI</div>
+                <p>Pembagian sejarah AI ke dalam fase-fase kronologis berdasarkan karakteristik utama tiap era — seperti era kelahiran, musim dingin AI, kebangkitan sistem pakar, era machine learning, hingga era deep learning dan AI generatif.</p>
+            </div>
+
+            <div class="perspective-grid">
+                <div class="perspective-box">
+                    <div class="p-num">1 · Perspektif Teknis</div>
+                    <h4>Evolusi Algoritma & Arsitektur</h4>
+                    <p>Sejarah AI dilihat sebagai perjalanan peningkatan kapabilitas komputasi — dari aturan simbolik (symbolic AI) menuju jaringan saraf (neural networks) dan transformator (transformers).</p>
+                </div>
+                <div class="perspective-box">
+                    <div class="p-num">2 · Perspektif Sosial</div>
+                    <h4>Dinamika Harapan & Kekecewaan</h4>
+                    <p>Sejarah AI juga adalah sejarah siklus "hype" — masa optimisme berlebihan yang diikuti oleh kekecewaan (AI Winter), lalu kebangkitan kembali dengan pendekatan baru.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Periodisasi Sejarah AI</a>
+        </div>
+
+        <!-- Section B -->
+        <div class="section">
+            <div class="section-label">B</div>
+            <h2>Hakikat Evolusi AI: Dari Mimpi ke Realitas</h2>
+            <p>Evolusi AI bukanlah garis lurus menuju kesempurnaan. Ia adalah perjalanan berliku yang penuh dengan terobosan dramatis, kegagalan memalukan, dan kebangkitan tak terduga. Setiap fase memiliki "jiwa"-nya sendiri — semangat tertentu yang mendorong para peneliti, pendanaan yang mengalir atau mengering, dan ekspektasi masyarakat yang naik-turun.</p>
+            <p>Bagi Generasi Z yang tumbuh di era ChatGPT, penting untuk menyadari bahwa AI yang mereka gunakan hari ini adalah hasil akumulasi lebih dari 70 tahun riset, investasi, dan eksperimen — banyak di antaranya yang gagal sebelum akhirnya berhasil. Memahami hakikat evolusi ini mengajarkan kerendahan hati intelektual dan penghargaan terhadap proses.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">💭</div>
+                    <h4>Fase Filosofis</h4>
+                    <p>Sebelum AI menjadi teknologi, ia adalah pertanyaan filosofis: "Bisakah mesin berpikir?" — pertanyaan yang telah menggoda pemikir sejak zaman Descartes dan Leibniz.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧪</div>
+                    <h4>Fase Eksperimental</h4>
+                    <p>Tahun 1950-1970: Era optimisme awal ketika para pionir percaya AI umum (AGI) akan tercapai dalam 20 tahun — sebuah prediksi yang ternyata meleset jauh.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">❄️</div>
+                    <h4>Fase AI Winter</h4>
+                    <p>Periode kekecewaan ketika pendanaan mengering karena janji-janji AI tidak terpenuhi — terjadi dua kali (1974-1980 dan 1987-1993).</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔥</div>
+                    <h4>Fase Kebangkitan</h4>
+                    <p>Kombinasi data masif, komputasi GPU, dan algoritma deep learning melahirkan era baru AI yang mampu melampaui kemampuan manusia dalam tugas-tugas spesifik.</p>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                "Sejarah AI mengajarkan kita bahwa kemajuan teknologi tidak pernah linear. Ia bergerak dalam siklus harapan dan kekecewaan — dan Generasi Z kini hidup di puncak salah satu siklus paling transformatif dalam sejarah peradaban manusia."
+                <span class="quote-source">— Refleksi Bab 2</span>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Siklus Hype AI</a>
+        </div>
+
+        <!-- Section C -->
+        <div class="section">
+            <div class="section-label">C</div>
+            <h2>Era-Era Utama dalam Sejarah AI</h2>
+            <p>Sejarah AI dapat dibagi menjadi beberapa era utama yang masing-masing memiliki karakteristik, pencapaian, dan tantangan tersendiri. Memahami era-era ini membantu Generasi Z menempatkan teknologi AI yang mereka gunakan hari ini dalam konteks historis yang tepat.</p>
+
+            <div class="era-grid">
+                <div class="era-card">
+                    <div class="era-period">1943 – 1956</div>
+                    <h4>🌅 Era Awal & kelahiran Istilah AI</h4>
+                    <p>Model neuron McCulloch-Pitts (1943), Turing Test (1950), dan Konferensi Dartmouth (1956) yang melahirkan istilah "Artificial Intelligence".</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">1956 – 1974</div>
+                    <h4>🌟 Era Keemasan Pertama</h4>
+                    <p>Optimisme meledak. Lahirnya ELIZA (1966), SHRDLU (1970), dan keyakinan bahwa AGI akan tercapai dalam dua dekade. Pendanaan mengalir deras.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">1974 – 1980</div>
+                    <h4>❄️ AI Winter Pertama</h4>
+                    <p>Kekecewaan melanda. Kritik dari Lighthill Report (Inggris) dan pendanaan DARPA dipangkas. Banyak peneliti meninggalkan bidang ini.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">1980 – 1987</div>
+                    <h4>💼 Era Sistem Pakar</h4>
+                    <p>Kebangkitan melalui expert systems seperti MYCIN dan XCON. Industri mulai mengadopsi AI untuk keputusan bisnis. Nilai pasar mencapai miliaran dolar.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">1987 – 1993</div>
+                    <h4>❄️ AI Winter Kedua</h4>
+                    <p>Runtuhnya pasar Lisp machine, pendanaan kembali menyusut. Namun di balik layar, riset machine learning mulai berkembang diam-diam.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">1997 – 2011</div>
+                    <h4>♟️ Era Kompetisi Man vs Mesin</h4>
+                    <p>Deep Blue mengalahkan Kasparov (1997), Watson memenangkan Jeopardy (2011). AI membuktikan kemampuan di domain spesifik yang terbatas.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">2012 – 2020</div>
+                    <h4>🧠 Era Deep Learning</h4>
+                    <p>AlexNet (2012), AlphaGo (2016), dan revolusi neural network mendalam. AI mulai mengungguli manusia dalam pengenalan gambar, suara, dan permainan.</p>
+                </div>
+                <div class="era-card">
+                    <div class="era-period">2022 – Sekarang</div>
+                    <h4>🚀 Era AI Generatif</h4>
+                    <p>ChatGPT (2022), Gemini, Midjourney, dan AI multimodal. Era ketika AI tidak hanya mengenali pola, tetapi menciptakan konten orisinal — mengubah wajah pendidikan, seni, dan pekerjaan.</p>
+                </div>
+            </div>
+
+            <div class="concept-key">
+                <div class="ck-label">📌 Konsep Kunci</div>
+                <p><strong>AI Winter</strong> = Periode ketika minat, pendanaan, dan riset AI mengalami penurunan drastis akibat kegagalan memenuhi janji-janji berlebihan. Sejarah mencatat dua AI Winter utama (1974-1980 dan 1987-1993). Fenomena ini mengingatkan bahwa kemajuan teknologi tidak pernah terhindarkan — ia memerlukan fondasi yang kokoh.</p>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Era-Era AI</a>
+        </div>
+
+        <!-- Section D -->
+        <div class="section">
+            <div class="section-label">D</div>
+            <h2>Tonggak-Tonggak Penting Sejarah AI</h2>
+            <p>Di sepanjang perjalanannya, sejarah AI ditandai oleh serangkaian momen penting yang menjadi titik balik — baik dalam hal teori, implementasi, maupun dampak sosial. Mengenal tonggak-tonggak ini membantu Generasi Z memahami bahwa setiap fitur AI yang mereka gunakan hari ini memiliki "sejarah kelahiran" yang panjang.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="year">1943</span>
+                    <h4>Model Neuron McCulloch-Pitts</h4>
+                    <p>Warren McCulloch dan Walter Pitts merancang model matematis pertama dari neuron buatan — fondasi teoretis bagi seluruh jaringan saraf modern.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">1950</span>
+                    <h4>Turing Test oleh Alan Turing</h4>
+                    <p>Artikel "Computing Machinery and Intelligence" mengajukan pertanyaan ikonik: "Can machines think?" dan memperkenalkan uji Turing sebagai standar kecerdasan mesin.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">1956</span>
+                    <h4>Konferensi Dartmouth</h4>
+                    <p>John McCarthy, Marvin Minsky, dan rekan-rekannya secara resmi mencetuskan istilah "Artificial Intelligence" — menandai kelahiran AI sebagai disiplin ilmu mandiri.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">1966</span>
+                    <h4>ELIZA — Chatbot Pertama</h4>
+                    <p>Joseph Weizenbaum menciptakan ELIZA di MIT, program yang mampu meniru percakapan psikoterapis — leluhur jauh dari ChatGPT yang digunakan Gen Z hari ini.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">1997</span>
+                    <h4>Deep Blue Mengalahkan Kasparov</h4>
+                    <p>Superkomputer IBM mengalahkan juara catur dunia Garry Kasparov — momen simbolis ketika mesin mengungguli manusia dalam permainan strategis.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2011</span>
+                    <h4>IBM Watson di Jeopardy</h4>
+                    <p>Watson mengalahkan dua juara terbesar Jeopardy!, menunjukkan kemampuan AI dalam memahami bahasa alami dan pengetahuan umum.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2012</span>
+                    <h4>AlexNet & Revolusi Deep Learning</h4>
+                    <p>Jaringan saraf dalam AlexNet memenangkan kompetisi ImageNet dengan selisih besar — menandai kebangkitan deep learning yang mengubah seluruh bidang AI.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2016</span>
+                    <h4>AlphaGo Mengalahkan Lee Sedol</h4>
+                    <p>AI DeepMind mengalahkan juara dunia Go Lee Sedol 4-1 — pencapaian yang dianggap mustahil karena kompleksitas permainan Go yang luar biasa.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2017</span>
+                    <h4>Arsitektur Transformer</h4>
+                    <p>Google mempublikasikan paper "Attention Is All You Need" — fondasi arsitektur yang melahirkan GPT, BERT, dan seluruh AI generatif modern.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2022</span>
+                    <h4>Peluncuran ChatGPT</h4>
+                    <p>OpenAI meluncurkan ChatGPT pada November 2022 — mencapai 100 juta pengguna dalam 2 bulan, menjadikannya aplikasi konsumen dengan pertumbuhan tercepat dalam sejarah.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2023 – 2026</span>
+                    <h4>Era AI Multimodal & Agen</h4>
+                    <p>GPT-4, Gemini, Claude, dan AI agen otonom. AI tidak hanya memahami teks, tetapi juga gambar, suara, video, dan mulai bertindak secara mandiri — memasuki era yang mendefinisikan ulang hubungan manusia-mesin bagi Generasi Z.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Tonggak Sejarah AI</a>
+        </div>
+
+        <!-- Section E -->
+        <div class="section">
+            <div class="section-label">E</div>
+            <h2>Ruang Lingkup Pembahasan Sejarah AI</h2>
+            <p>Pembahasan sejarah AI dalam buku ini mencakup berbagai dimensi yang saling terkait. Ruang lingkup ini dirancang agar Generasi Z tidak hanya menghafal tanggal dan peristiwa, tetapi memahami pola, makna, dan implikasi dari setiap fase perkembangan.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🧠</div>
+                    <h4>Akar Filosofis</h4>
+                    <p>Pertanyaan mendasar: "Bisakah mesin berpikir?" — dari Descartes hingga Turing, fondasi pemikiran yang melahirkan AI.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📅</div>
+                    <h4>Periodisasi Era</h4>
+                    <p>Pembagian sejarah AI ke dalam era-era utama beserta karakteristik, pencapaian, dan tantangan masing-masing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👥</div>
+                    <h4>Para Pionir</h4>
+                    <p>Mengenal tokoh-tokoh kunci: Alan Turing, John McCarthy, Marvin Minsky, Geoffrey Hinton, hingga Sam Altman.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚙️</div>
+                    <h4>Evolusi Teknologi</h4>
+                    <p>Perkembangan algoritma: dari symbolic AI, expert systems, machine learning, deep learning, hingga transformer.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💰</div>
+                    <h4>Dinamika Pendanaan</h4>
+                    <p>Siklus "hype" dan AI Winter — bagaimana investasi dan ekspektasi membentuk arah riset AI.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌐</div>
+                    <h4>Dampak Sosial</h4>
+                    <p>Bagaimana setiap fase AI mengubah masyarakat, pekerjaan, dan cara manusia memandang kecerdasan itu sendiri.</p>
+                </div>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Ruang Lingkup Sejarah AI</a>
+        </div>
+
+        <!-- Section F -->
+        <div class="section">
+            <div class="section-label">F</div>
+            <h2>Fungsi Mempelajari Sejarah AI bagi Generasi Z</h2>
+            <p>Bagi Generasi Z yang hidup di tengah badai revolusi AI, mempelajari sejarah AI bukan aktivitas akademis yang usang — ia adalah kebutuhan strategis untuk menavigasi masa depan dengan bijak. Sejarah memberikan "peta" yang membantu kita memahami ke mana arah teknologi ini, bukan hanya dari mana ia berasal.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🗺️</div>
+                    <h4>Fungsi Pemetaan</h4>
+                    <p>Memberikan konteks historis agar Gen Z memahami posisi mereka dalam gelombang perubahan — bukan sebagai korban, melainkan sebagai aktor sadar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔮</div>
+                    <h4>Fungsi Proyektif</h4>
+                    <p>Pola sejarah membantu memproyeksikan tren masa depan — siapa yang menguasai AI akan menguasai abad ke-21, sebagaimana siapa yang menguasai uap menguasai abad ke-19.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛡️</div>
+                    <h4>Fungsi Protektif</h4>
+                    <p>Memahami siklus hype dan AI Winter membantu Gen Z tidak terjebak dalam euforia berlebihan atau skeptisisme ekstrem terhadap AI.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💡</div>
+                    <h4>Fungsi Inspiratif</h4>
+                    <p>Kisah para pionir AI — yang gagal berkali-kali sebelum berhasil — mengajarkan ketahanan intelektual dan keberanian berpikir berbeda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚖️</div>
+                    <h4>Fungsi Kritis</h4>
+                    <p>Sejarah mengungkap bahwa AI tidak netral — ia dibentuk oleh nilai, bias, dan kepentingan penciptanya. Kesadaran ini penting untuk penggunaan yang etis.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌱</div>
+                    <h4>Fungsi Adaptif</h4>
+                    <p>Memahami evolusi AI membantu Gen Z mempersiapkan diri untuk perubahan karier dan keterampilan yang akan datang di dekade-dekade mendatang.</p>
+                </div>
+            </div>
+
+            <div class="reflection-box">
+                <div class="ref-label">📌 Refleksi</div>
+                <p><strong>Sejarah sebagai Guru Terbaik</strong> — Generasi Z yang memahami sejarah AI tidak akan mengulangi kesalahan masa lalu (seperti euforia berlebihan tahun 1960-an atau kepanikan AI Winter). Mereka akan menjadi generasi yang menggunakan AI dengan mata terbuka — menghargai potensi, waspada terhadap risiko, dan siap menghadapi gelombang perubahan berikutnya.</p>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Mengapa Sejarah AI Penting</a>
+        </div>
+
+        <!-- Section G -->
+        <div class="section">
+            <div class="section-label">G</div>
+            <h2>Perbandingan Perspektif: Teknologis vs Sosial-Historis</h2>
+            <p>Sejarah AI dapat dipandang dari berbagai sudut. Dua perspektif utama — teknologis dan sosial-historis — memberikan pemahaman yang saling melengkapi. Memahami perbedaan keduanya membantu Generasi Z melihat sejarah AI secara utuh, tidak datar.</p>
+
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Aspek</th>
+                        <th>Perspektif Teknologis</th>
+                        <th>Perspektif Sosial-Historis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Fokus Utama</strong></td>
+                        <td>Evolusi algoritma, arsitektur, dan kapabilitas teknis</td>
+                        <td>Dampak AI terhadap masyarakat, budaya, dan peradaban</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Unit Analisis</strong></td>
+                        <td>Model, paper, benchmark teknis</td>
+                        <td>Manusia, institusi, kebijakan, gerakan sosial</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pandangan thd Kegagalan</strong></td>
+                        <td>AI Winter sebagai "hambatan teknis" yang harus diatasi</td>
+                        <td>AI Winter sebagai cermin ekspektasi sosial yang tidak realistis</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pahlawan Sejarah</strong></td>
+                        <td>Turing, McCarthy, Hinton — sang penemu</td>
+                        <td>Masyarakat, regulator, pengguna — sang penerima dampak</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ukuran Kemajuan</strong></td>
+                        <td>Akurasi, kecepatan, skalabilitas sistem</td>
+                        <td>Kesejahteraan, keadilan, keberlanjutan sosial</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pelajaran bagi Gen Z</strong></td>
+                        <td>Kuasai teknologinya, bangun keterampilan teknis</td>
+                        <td>Pahami konteksnya, bangun kesadaran etis & kritis</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Dua Lensa Sejarah AI</a>
+        </div>
+
+        <!-- Section H -->
+        <div class="section">
+            <div class="section-label">H</div>
+            <h2>Urgensi Mempelajari Sejarah AI bagi Generasi Z</h2>
+            <p>Di tengah derasnya arus informasi tentang AI terbaru, banyak Generasi Z terjebak dalam "presentisme" — hanya关注 masa kini tanpa memahami akar historisnya. Padahal, pemahaman sejarah adalah fondasi untuk menjadi pengguna, pencipta, dan pengarah AI yang bijaksana.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🧭</div>
+                    <h4>Orientasi di Era Disrupsi</h4>
+                    <p>Sejarah AI memberikan "kompas" untuk menavigasi perubahan cepat — memahami pola membantu Gen Z tidak terjebak kepanikan atau euforia.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔍</div>
+                    <h4>Membedakan Hype vs Realitas</h4>
+                    <p>Dengan memahami siklus hype-AI Winter, Gen Z dapat bersikap kritis terhadap klaim berlebihan tentang kemampuan AI yang sering beredar di media.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎓</div>
+                    <h4>Fondasi Literasi Digital</h4>
+                    <p>Sejarah AI adalah bagian penting dari literasi digital abad ke-21 — sama pentingnya dengan memahami sejarah internet atau revolusi industri.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💼</div>
+                    <h4>Kesiapan Karier Masa Depan</h4>
+                    <p>Memahami arah evolusi AI membantu Gen Z mempersiapkan keterampilan yang akan relevan di masa depan, bukan yang sudah usang.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚖️</div>
+                    <h4>Kesadaran Etis & Sosial</h4>
+                    <p>Sejarah mengungkap bahwa AI tidak netral — ia membawa bias, kepentingan, dan nilai penciptanya. Kesadaran ini penting untuk penggunaan yang bertanggung jawab.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🌍</div>
+                    <h4>Tanggung Jawab Peradaban</h4>
+                    <p>Gen Z akan menjadi pemimpin masa depan — keputusan mereka tentang AI akan dibentuk oleh seberapa baik mereka memahami sejarah dan pelajaran dari masa lalu.</p>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                "Generasi yang tidak mengenal sejarah teknologinya sendiri adalah generasi yang akan dipermainkan oleh teknologi tersebut. Memahami bagaimana AI lahir, tumbuh, dan berubah adalah langkah pertama untuk menjadi tuan — bukan budak — dari revolusi digital."
+                <span class="quote-source">— Refleksi Penutup Bab 2</span>
+            </div>
+
+            <a href="#" class="video-btn" onclick="openModal(event)">▶ 🎬 Tampilkan Video: Urgensi Sejarah AI</a>
+        </div>
+
+        <!-- Keywords -->
+        <div class="keywords-section">
+            <h3>◆ <span>Kata Kunci Bab Ini</span></h3>
+            <div class="keyword-tags">
+                <span class="keyword-tag">Turing Test</span>
+                <span class="keyword-tag">Dartmouth 1956</span>
+                <span class="keyword-tag">AI Winter</span>
+                <span class="keyword-tag">Expert Systems</span>
+                <span class="keyword-tag">Deep Learning</span>
+                <span class="keyword-tag">Transformer</span>
+                <span class="keyword-tag">ChatGPT</span>
+                <span class="keyword-tag">Alan Turing</span>
+                <span class="keyword-tag">John McCarthy</span>
+                <span class="keyword-tag">Deep Blue</span>
+                <span class="keyword-tag">AlphaGo</span>
+                <span class="keyword-tag">AI Generatif</span>
+                <span class="keyword-tag">Periodisasi</span>
+                <span class="keyword-tag">Siklus Hype</span>
+            </div>
+            <div class="quote-arabic">أَفَلَمْ يَسِيْرُوْا فِى الْاَرْضِ فَتَكُوْنَ لَهُمْ قُلُوْبٌ يَعْقِلُوْنَ بِهَا</div>
+            <p class="quote-translation">"Maka apakah mereka tidak berjalan di muka bumi, sehingga mereka mempunyai hati yang dengan itu mereka dapat memahami?"</p>
+            <p class="quote-ref">— QS. Al-Hajj [22]: 46</p>
+        </div>
+
+        <!-- Quiz Section -->
+        <div class="quiz-section">
+            <div class="quiz-icon">📝</div>
+            <h3>Uji Pemahaman Anda</h3>
+            <p>Setelah mempelajari Bab 2, ukur pemahaman Anda melalui uji formatif yang telah disiapkan. Jawab 10 pertanyaan pilihan ganda dan esai singkat.</p>
+            <a href="uji-formatif-2.html" class="quiz-btn">📝 Ikuti Uji Formatif Bab 2 →</a>
+        </div>
+
+        <!-- Chapter Navigation -->
+        <div class="chapter-nav">
+            <a href="1.html" class="nav-btn">
+                <span style="font-size: 1.3rem;">←</span>
+                <div>
+                    <div class="nav-label">Sebelumnya</div>
+                    <div class="nav-title">Bab 1: Pengantar Era AI & Gen Z</div>
+                </div>
+            </a>
+            <a href="3.html" class="nav-btn next">
+                <div>
+                    <div class="nav-label">Selanjutnya →</div>
+                    <div class="nav-title">Bab 3: Bentuk-Bentuk AI Populer di Kalangan Gen Z</div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal-overlay" id="videoModal">
+        <div class="modal">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <h3>🎬 Video Pembelajaran</h3>
+            <p>Video pembelajaran akan segera tersedia.<br>Hubungi penulis untuk akses konten video lengkap.</p>
+            <p style="margin-top: 1rem; color: #00d2ff;">f_06@gmail.com</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">Initial F</div>
+        <p>© 2026 · Initial F</p>
+        <p>Suzuran School · Hak Cipta Dilindungi Undang-Undang</p>
+        <p><a href="mailto:f_06@gmail.com">f_06@gmail.com</a></p>
+    </footer>
+
+    <script>
+        function openModal(e) {
+            if (e) e.preventDefault();
+            document.getElementById('videoModal').classList.add('active');
+        }
+        function closeModal() {
+            document.getElementById('videoModal').classList.remove('active');
+        }
+        document.getElementById('videoModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+    </script>
+
+</body>
+</html>
